@@ -1,0 +1,50 @@
+{
+  "medications": [
+    "amoxicillin", "amoxicillin-clavulanate", "augmentin", "ampicillin",
+    "azithromycin", "clarithromycin", "erythromycin", "doxycycline",
+    "ciprofloxacin", "levofloxacin", "moxifloxacin", "metronidazole",
+    "vancomycin", "linezolid", "clindamycin", "trimethoprim-sulfamethoxazole",
+    "ceftriaxone", "cefuroxime", "cefazolin", "cephalexin", "cefixime",
+    "meropenem", "imipenem", "piperacillin-tazobactam", "colistin",
+    "paracetamol", "acetaminophen", "ibuprofen", "naproxen", "aspirin",
+    "diclofenac", "celecoxib", "tramadol", "morphine", "codeine", "oxycodone",
+    "fentanyl", "ketamine", "gabapentin", "pregabalin",
+    "atorvastatin", "rosuvastatin", "simvastatin", "lovastatin",
+    "metformin", "glibenclamide", "glipizide", "sitagliptin",
+    "insulin glargine", "insulin aspart", "insulin regular",
+    "amlodipine", "nifedipine", "verapamil", "diltiazem",
+    "enalapril", "lisinopril", "ramipril", "captopril",
+    "losartan", "valsartan", "telmisartan", "irbesartan",
+    "metoprolol", "atenolol", "carvedilol", "bisoprolol", "propranolol",
+    "furosemide", "hydrochlorothiazide", "spironolactone",
+    "warfarin", "heparin", "enoxaparin", "dabigatran", "rivaroxaban", "apixaban",
+    "salbutamol", "albuterol", "ipratropium", "tiotropium",
+    "prednisolone", "prednisone", "methylprednisolone", "dexamethasone",
+    "hydrocortisone", "betamethasone", "budesonide",
+    "omeprazole", "pantoprazole", "esomeprazole", "ranitidine", "famotidine",
+    "ondansetron", "metoclopramide", "domperidone", "promethazine",
+    "lorazepam", "diazepam", "midazolam", "alprazolam", "clonazepam",
+    "phenytoin", "carbamazepine", "valproic acid", "levetiracetam",
+    "haloperidol", "risperidone", "olanzapine", "quetiapine", "clozapine",
+    "sertraline", "fluoxetine", "escitalopram", "amitriptyline", "mirtazapine",
+    "digoxin", "amiodarone", "adenosine", "atropine", "adrenaline", "epinephrine",
+    "dopamine", "norepinephrine", "dobutamine", "phenylephrine",
+    "clopidogrel", "ticagrelor", "prasugrel",
+    "allopurinol", "colchicine", "hydroxychloroquine", "methotrexate",
+    "azathioprine", "cyclosporine", "tacrolimus", "mycophenolate",
+    "ferrous sulfate", "folic acid", "vitamin B12", "zinc sulfate",
+    "calcium carbonate", "vitamin D3", "magnesium sulfate",
+    "normal saline", "ringer's lactate", "dextrose", "albumin"
+  ],
+  "dosage_forms": [
+    "tablet", "capsule", "syrup", "suspension", "injection",
+    "infusion", "inhaler", "suppository", "patch", "cream",
+    "ointment", "drops", "solution", "powder", "gel"
+  ],
+  "frequencies": [
+    "once daily", "OD", "twice daily", "BD", "BID",
+    "three times daily", "TID", "TDS", "four times daily", "QID",
+    "every 6 hours", "every 8 hours", "every 12 hours",
+    "at bedtime", "nocte", "as needed", "PRN", "stat"
+  ]
+}
