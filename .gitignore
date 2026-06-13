@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.env
+.venv*
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Project-specific
+jobs/
+*.log
+
+# Editor configurations
+.vscode/
+.idea/
+*.swp
+*.swo
